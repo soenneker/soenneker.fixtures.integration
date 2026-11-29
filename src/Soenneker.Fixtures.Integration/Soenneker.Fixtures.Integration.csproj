@@ -52,7 +52,7 @@
         <PackageReference Include="Serilog.Sinks.XUnit.Injectable" Version="11.0.309" />
         <PackageReference Include="Soenneker.Enums.DeployEnvironment" Version="11.0.267" />
         <PackageReference Include="Soenneker.StartupFilters.IntegrationTests" Version="11.0.153" />
-        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1014" />
+        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1016" />
         <PackageReference Include="Soenneker.Utils.Test.AuthHandler" Version="11.0.408" />
     </ItemGroup>
     <ItemGroup>
