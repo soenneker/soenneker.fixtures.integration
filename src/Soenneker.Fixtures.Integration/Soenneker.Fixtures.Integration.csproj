@@ -51,11 +51,11 @@
         <PackageReference Include="Serilog.Sinks.Async" Version="2.1.0" />
         <PackageReference Include="Serilog.Sinks.XUnit.Injectable" Version="11.0.312" />
         <PackageReference Include="Soenneker.Enums.DeployEnvironment" Version="11.0.269" />
-        <PackageReference Include="Soenneker.StartupFilters.IntegrationTests" Version="11.0.155" />
-        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1022" />
+        <PackageReference Include="Soenneker.StartupFilters.IntegrationTests" Version="11.0.156" />
+        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1023" />
         <PackageReference Include="Soenneker.Utils.Test.AuthHandler" Version="11.0.417" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.Extensions.ValueTask" Version="11.0.138" />
+        <PackageReference Include="Soenneker.Extensions.ValueTask" Version="11.0.139" />
     </ItemGroup>
 </Project>
