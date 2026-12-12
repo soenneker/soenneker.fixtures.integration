@@ -94,7 +94,7 @@ public class IntegrationFixture : IIntegrationFixture
                     var sink = sp.GetRequiredService<IInjectableTestOutputSink>();
 
                     loggerConfiguration.MinimumLevel.Verbose()
-                                       .WriteTo.Async(a => a.InjectableTestOutput(sink))
+                                       .WriteTo.InjectableTestOutput(sink)
                                        .Enrich.FromLogContext();
                 });
             });
@@ -133,17 +133,24 @@ public class IntegrationFixture : IIntegrationFixture
         });
     }
 
-    /// <summary>
-    /// Asynchronously releases resources used by the current instance.
-    /// </summary>
-    /// <returns>A task that represents the asynchronous operation.</returns>
-    public async ValueTask DisposeAsync()
+    public ValueTask DisposeAsync() => DisposeFactories(_factories.Values);
+
+    internal static async ValueTask DisposeFactories(IEnumerable<IFactoryHolder> factories)
     {
-        // Dispose all *created* factories
-        foreach (IFactoryHolder holder in _factories.Values)
+        List<Exception>? failures = null;
+        foreach (IFactoryHolder holder in factories)
         {
-            await holder.DisposeIfCreated()
-                        .NoSync();
+            try
+            {
+                await holder.DisposeIfCreated().NoSync();
+            }
+            catch (Exception ex)
+            {
+                (failures ??= []).Add(ex);
+            }
         }
+
+        if (failures is not null)
+            throw new AggregateException(failures);
     }
 }
