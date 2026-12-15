@@ -47,10 +47,11 @@
     </ItemGroup>
 
     <ItemGroup>
+        <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
         <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="11.0.1" />
         <PackageReference Include="Serilog.Extensions.Hosting" Version="11.0.1" />
         <PackageReference Include="Serilog.Sinks.XUnit.Injectable" Version="11.0.327" />
-        <PackageReference Include="Soenneker.Enums.DeployEnvironment" Version="11.0.278" />
+        <PackageReference Include="Soenneker.Enums.DeployEnvironment" Version="11.0.279" />
         <PackageReference Include="Soenneker.StartupFilters.IntegrationTests" Version="11.0.158" />
         <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1056" />
         <PackageReference Include="Soenneker.Utils.Test.AuthHandler" Version="11.0.441" />
