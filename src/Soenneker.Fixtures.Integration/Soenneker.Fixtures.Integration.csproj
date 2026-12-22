@@ -56,6 +56,6 @@
         <PackageReference Include="Soenneker.Utils.Test.AuthHandler" Version="11.0.446" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.Extensions.ValueTask" Version="11.0.142" />
+        <PackageReference Include="Soenneker.Extensions.ValueTask" Version="11.0.143" />
     </ItemGroup>
 </Project>
