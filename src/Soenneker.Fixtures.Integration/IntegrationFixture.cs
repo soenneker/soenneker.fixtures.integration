@@ -32,7 +32,7 @@ public class IntegrationFixture : IIntegrationFixture
     // Defensive cache; avoids duplicate FS checks if multiple factories resolve the same project.
     private static readonly ConcurrentDictionary<(string BaseDirectory, string ProjectName), string> _appSettingsPathCache = new();
 
-    private readonly ConcurrentDictionary<Type, IFactoryHolder> _factories = new();
+    private readonly ConcurrentDictionary<Type, IFactoryHolder> _factories = new(concurrencyLevel: 2, capacity: 3);
 
     public Faker Faker { get; private set; } = null!;
 
