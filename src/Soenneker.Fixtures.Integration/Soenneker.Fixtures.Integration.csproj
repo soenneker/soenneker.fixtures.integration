@@ -49,11 +49,11 @@
     <ItemGroup>
         <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="11.0.1" />
         <PackageReference Include="Serilog.Extensions.Hosting" Version="11.0.1" />
-        <PackageReference Include="Serilog.Sinks.XUnit.Injectable" Version="11.0.333" />
+        <PackageReference Include="Serilog.Sinks.XUnit.Injectable" Version="11.0.334" />
         <PackageReference Include="Soenneker.Enums.DeployEnvironment" Version="11.0.281" />
         <PackageReference Include="Soenneker.StartupFilters.IntegrationTests" Version="11.0.159" />
         <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1069" />
-        <PackageReference Include="Soenneker.Utils.Test.AuthHandler" Version="11.0.451" />
+        <PackageReference Include="Soenneker.Utils.Test.AuthHandler" Version="11.0.452" />
     </ItemGroup>
     <ItemGroup>
         <PackageReference Include="Soenneker.Extensions.ValueTask" Version="11.0.143" />
