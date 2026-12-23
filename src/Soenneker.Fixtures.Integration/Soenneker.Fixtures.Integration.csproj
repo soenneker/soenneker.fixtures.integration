@@ -53,7 +53,7 @@
         <PackageReference Include="Soenneker.Enums.DeployEnvironment" Version="11.0.281" />
         <PackageReference Include="Soenneker.StartupFilters.IntegrationTests" Version="11.0.159" />
         <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1069" />
-        <PackageReference Include="Soenneker.Utils.Test.AuthHandler" Version="11.0.455" />
+        <PackageReference Include="Soenneker.Utils.Test.AuthHandler" Version="11.0.456" />
     </ItemGroup>
     <ItemGroup>
         <PackageReference Include="Soenneker.Extensions.ValueTask" Version="11.0.143" />
